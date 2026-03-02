@@ -1,0 +1,44 @@
+﻿<Window x:Class="CalculatorApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CalculatorApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="0,0,0,-9">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="451*"/>
+            <ColumnDefinition Width="349*"/>
+        </Grid.ColumnDefinitions>
+        <Button Content="1" HorizontalAlignment="Left" Margin="55,118,0,0" VerticalAlignment="Top" Click="Number_Click" Height="50" Width="50"/>
+        <Button Content="/" HorizontalAlignment="Left" Margin="372,341,0,0" VerticalAlignment="Top" Click="Operator_Click" Height="50" Width="50"/>
+        <Button Content="=" HorizontalAlignment="Left" Margin="266,341,0,0" VerticalAlignment="Top" Click="Equal_Click" Height="50" Width="50"/>
+        <Button Content="Clear" HorizontalAlignment="Left" Margin="160,341,0,0" VerticalAlignment="Top" Click="Clear_Click" Height="50" Width="50"/>
+        <Button Content="0" HorizontalAlignment="Left" Margin="55,341,0,0" VerticalAlignment="Top" Click="Number_Click" Height="50" Width="50"/>
+        <Button Content="*" HorizontalAlignment="Left" Margin="372,265,0,0" VerticalAlignment="Top" Click="Operator_Click" Height="50" Width="50"/>
+        <Button Content="9" HorizontalAlignment="Left" Margin="266,265,0,0" VerticalAlignment="Top" Click="Number_Click" Height="50" Width="50"/>
+        <Button Content="8" HorizontalAlignment="Left" Margin="160,265,0,0" VerticalAlignment="Top" Click="Number_Click" Height="50" Width="50"/>
+        <Button Content="7" HorizontalAlignment="Left" Margin="55,265,0,0" VerticalAlignment="Top" Click="Number_Click" Height="50" Width="50"/>
+        <Button Content="-" HorizontalAlignment="Left" Margin="372,193,0,0" VerticalAlignment="Top" Click="Operator_Click" Height="50" Width="50"/>
+        <Button Content="6" HorizontalAlignment="Left" Margin="266,193,0,0" VerticalAlignment="Top" Click="Number_Click" Height="50" Width="50"/>
+        <Button Content="5" HorizontalAlignment="Left" Margin="160,193,0,0" VerticalAlignment="Top" Click="Number_Click" Height="50" Width="50"/>
+        <Button Content="4" HorizontalAlignment="Left" Margin="55,193,0,0" VerticalAlignment="Top" Click="Number_Click" Height="50" Width="50"/>
+        <Button Content="+" HorizontalAlignment="Left" Margin="372,118,0,0" VerticalAlignment="Top" Click="Operator_Click" Height="50" Width="50"/>
+        <Button Content="3" HorizontalAlignment="Left" Margin="266,118,0,0" VerticalAlignment="Top" Click="Number_Click" Height="50" Width="50"/>
+        <Button Content="2" HorizontalAlignment="Left" Margin="160,118,0,0" VerticalAlignment="Top" Click="Number_Click" Height="50" Width="50"/>
+        <TextBox x:Name="ResOutput" HorizontalAlignment="Left" Margin="55,36,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="367" Height="50"/>
+        <Button Content="Query" HorizontalAlignment="Left" Margin="206,36,0,0" VerticalAlignment="Top" Click="Query_Click" Height="50" Width="50" Grid.Column="1"/>
+        <Button Content="Insert" HorizontalAlignment="Left" Margin="100,36,0,0" VerticalAlignment="Top" Click="Insert_Click" Height="50" Width="50" Grid.Column="1"/>
+        <TextBox x:Name="PreOutput" HorizontalAlignment="Left" Margin="145,118,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="172" Height="50" Grid.Column="1"/>
+        <TextBlock Grid.Column="1" HorizontalAlignment="Left" Margin="35,128,0,0" TextWrapping="Wrap" Text="Preorder" VerticalAlignment="Top" Height="25" Width="90" FontSize="20"/>
+        <TextBox
+x:Name="PostOutput" Width="172" VerticalAlignment="Top" TextWrapping="Wrap" Margin="145,188,0,0" Height="50" HorizontalAlignment="Left" Grid.Column="1"/>
+        <TextBlock Grid.Column="1" HorizontalAlignment="Left" Margin="35,198,0,0" TextWrapping="Wrap" Text="Postorder" VerticalAlignment="Top" Height="25" Width="105" FontSize="20"/>
+        <TextBox x:Name="DecOutput" HorizontalAlignment="Left" Margin="145,267,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="172" Height="50" Grid.Column="1"/>
+        <TextBlock Grid.Column="1" HorizontalAlignment="Left" Margin="35,277,0,0" TextWrapping="Wrap" Text="Decimal" VerticalAlignment="Top" Height="25" Width="90" FontSize="20"/>
+        <TextBox x:Name="BinOutput" HorizontalAlignment="Left" Margin="145,336,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="172" Height="50" Grid.Column="1"/>
+        <TextBlock Grid.Column="1" HorizontalAlignment="Left" Margin="35,346,0,0" TextWrapping="Wrap" Text="Binary" VerticalAlignment="Top" Height="25" Width="90" FontSize="20"/>
+
+    </Grid>
+</Window>
